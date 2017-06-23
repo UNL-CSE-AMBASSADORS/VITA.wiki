@@ -4,6 +4,7 @@
   * [Download git](https://git-scm.com/downloads)
 * a text editor
   * most of the team uses _Atom_, but some other options include _Visual Studio Code_, _Sublime Text 3_, or _Notepad++_
+  * look through the packages once installed, lots of great utilities are available: JSHint, PHPLint, etc
   * [Download Atom](https://atom.io/)
   * [Download VSCode](https://code.visualstudio.com/download)
 * a SQL environment
