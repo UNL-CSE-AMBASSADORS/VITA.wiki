@@ -1,5 +1,3 @@
-# Getting Started
-
 ### You will need:
 * _git_
   * most of the team uses _Git Bash_ as their CLI, but another option is to use _Git Shell_ (for Windows)
