@@ -7,6 +7,6 @@ There are 3 types of users for our site: clients, volunteers, and site coordinat
 
 **Site coordinators** will also have an account and be able to sign in to the website. They will have all of the same abilities as a volunteer, with some additional abilities, such as being able to decide when appointments are available at a given location.
 
-The [[Site Map|Site-Map]] includes all of the urls available on the VITA website as well as who has access to those pages.
+The [[Site Map|Specifications/Site-Map]] includes all of the urls available on the VITA website as well as who has access to those pages.
 
-[[Requirements|Requirements]] include a more detailed list of all of the specs that this project requires.
+[[Requirements|Specifications/Requirements]] include a more detailed list of all of the specs that this project requires.
