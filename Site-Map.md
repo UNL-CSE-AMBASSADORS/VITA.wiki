@@ -18,6 +18,12 @@ The public queue.
 **/account/**  
 Information about the account, like the role and profile information.
 
+**/private/**  
+Volunteer stuff.
+
+**/private/queue/**  
+The private queue.
+
 ### Only Accessible by Site Coordinators
 **/something-that-will-get-changed-later/**  
 Filler text.
