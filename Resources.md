@@ -1,9 +1,11 @@
-# Vita and CSE Ambassadors Resources
+### CSE Ambassadors Resources
 
 Communication will primarily occur within Slack.  
 The CSE Ambassadors Slack URL is [cse-ambassadors.slack.com](https://cse-ambassadors.slack.com) and the channel is #vita-project.
 
 Colton Harper can help answer any questions or concerns about UNL's CSE Ambassadors.
+
+### VITA Resources
 
 Current Public Sites:
 * <http://engage.unl.edu/vita>
