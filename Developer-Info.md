@@ -7,7 +7,7 @@ In short, this site is being developed with standard html, css, and javascript (
 ## Our git process
 On the repo, all PRs go to the dev branch.
 1. Make sure your local branch is up to date by doing a `git pull`.
-2. Make a new branch with the issue number.
+2. Make a new branch with the issue number. `git checkout -b #-description`
 3. Develop on that branch.
 4. Push your local branch up to the repo with `git push -u origin <branch-name>`.
 5. On GitHub, make a PR for your branch and request reviews from at least 2 other team members.
