@@ -1,5 +1,5 @@
 # Welcome to the VITA wiki!
 
-* [[Vita Resources|resources]]
+* [[Vita Resources|Resources]]
 * [[Developer Info|Developer-Info]]
-* [[Specifications|specs]]
+* [[Specifications|Specifications]]
