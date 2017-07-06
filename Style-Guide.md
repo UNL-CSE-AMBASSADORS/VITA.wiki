@@ -1,3 +1,5 @@
+Tabs or Spaces? Tabs.
+
 ## MySQL
 * MySQL keywords should be **capitalized** for improved readability
 * Table names are **singular** and **UpperCamelCase**
@@ -51,3 +53,8 @@ ON  species
 * Always include the !DOCTYPE html tag at the top of the page (the current standard is HTML5 which does not require a link to the w3c standard in the tag)
 * Whenever possible, use the HTTPS protocol for sourcing images and other assets in a tag
 * All html tags are lowercase and class and id names are snake case
+
+### Responsive Design
+For breakpoints, we are using 600px and 960px.  
+* Similar to bootstrap, we are developing with a mobile-first mindset for breakpoints. Therefore, default styling is for screens less than 600px. These will primarily me mobile devices like phones and some small tablets; therefore, buttons, links and menus should be larger in order to be pressed with a finger.  
+* The other breakpoint is 960px. This breakpoint is for large screens, so that we can keep our content together.
