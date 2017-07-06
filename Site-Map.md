@@ -27,3 +27,8 @@ The private queue.
 ### Only Accessible by Site Coordinators
 **/something-that-will-get-changed-later/**  
 Filler text.
+
+
+## Components
+**nav**  
+The nav bar included at the top of each page. Re-formats for mobile devices and has additional content when there is a user logged in.
