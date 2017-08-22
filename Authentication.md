@@ -1,4 +1,4 @@
-As of PR#68, we have test users.
+As of PR #68, we have test users.
 
 | email                  | password |
 |------------------------|----------|
