@@ -2,8 +2,6 @@
 
 [[User Stories|User-Stories]] are available for our users.
 
-[[Requirements|Requirements]] include a more detailed list of all of the specs that this project requires.
-
 [[Authentication|Authentication]] includes the test users for testing authentication.
 
 ## Big picture discussion of the site
