@@ -1,3 +1,15 @@
+## URLs
+/
+/signup/
+/login/
+/queue/
+/profile/
+/management/
+/management/shifts/
+/management/sites/
+/management/certifications/
+/management/permissions/
+
 ## Pages
 
 **Home**  
