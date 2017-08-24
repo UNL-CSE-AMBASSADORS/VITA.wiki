@@ -102,9 +102,9 @@ Allowed Users: SiteAdmins
 Purpose: lists the tools available solely to a site admin  
 Key Features:
 * List of tools
-* Edit shifts
-* Edit sites
-* Verify certifications
+  * Edit shifts
+  * Edit sites
+  * Verify certifications
 Secondary Features:
 * <Feature 2>
 
