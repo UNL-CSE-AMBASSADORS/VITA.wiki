@@ -7,5 +7,6 @@
   * [[Style Guide|Style-Guide]]
 * [[Specifications|Specifications]]
   * [[Site Map|Site-Map]]
+  * [[User Stories|User-Stories]]
   * [[Requirements|Requirements]]
   * [[Authentication|Authentication]]
