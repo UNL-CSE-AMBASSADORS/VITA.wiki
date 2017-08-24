@@ -6,7 +6,7 @@
   * [[Environment Setup|Environment-Setup]]
   * [[Style Guide|Style-Guide]]
 * [[Specifications|Specifications]]
-  * [[Site Map|Site-Map]]
+  * [[Pages|Pages]]
   * [[User Stories|User-Stories]]
   * [[Requirements|Requirements]]
   * [[Authentication|Authentication]]
