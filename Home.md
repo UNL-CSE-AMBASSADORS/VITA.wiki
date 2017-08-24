@@ -8,5 +8,4 @@
 * [[Specifications|Specifications]]
   * [[Pages|Pages]]
   * [[User Stories|User-Stories]]
-  * [[Requirements|Requirements]]
   * [[Authentication|Authentication]]
