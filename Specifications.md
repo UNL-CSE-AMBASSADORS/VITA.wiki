@@ -1,4 +1,6 @@
-The [[Site Map|Site-Map]] includes all of the urls available on the VITA website as well as who has access to those pages.
+[[Pages|Pages]] includes all of the pages and urls available on the VITA website.
+
+[[User Stories|User-Stories]] are available for our users.
 
 [[Requirements|Requirements]] include a more detailed list of all of the specs that this project requires.
 
