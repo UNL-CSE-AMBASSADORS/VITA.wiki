@@ -47,8 +47,13 @@
   * When prompted for a password, type `root`
   * If the connection fails, ensure that you server is running and that the configurations are correct.
 ### Run the SQL Scripts to Setup the Database
-* In _MySQL Workbench_, open all of the files found in the 'mysql scripts' directory of the project
-* For all the SQL files
-  * Ensure that the first line is “use vita”
-  * Hit Query, and hit “Execute (All or Selection)”
-    * If the console shows any errors, consult a team member
+* Option 1 (only for Windows):
+  * Open PowerShell.
+  * Navigate to /mysql_scripts/
+  * Run the PowerShell script using `./RefreshTestDatabase.ps1`
+* Option 2:
+  * In _MySQL Workbench_, open all of the files found in the 'mysql scripts' directory of the project
+  * For all the SQL files
+    * Ensure that the first line is “use vita”
+    * Hit Query, and hit “Execute (All or Selection)”
+      * If the console shows any errors, consult a team member
