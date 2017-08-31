@@ -4,7 +4,8 @@
 
 [[Authentication|Authentication]] includes the test users for testing authentication.
 
-## Big picture discussion of the site
+_The following information may be out of date:_
+
 There are 3 types of users for our site: clients, volunteers, and site coordinators.
 
 **Clients** are the primary audience of the site. They are the people who are coming to VITA to get help with their taxes. They include low-income individuals from the community, UNL international students, and UNL students. They will never log in to the site. Instead, they will fill out a form that makes it easy for them to sign up for an appointment to meet with a volunteer who can help them. They need to know when appointments are available, if they are even eligible to receive help, and what they need to bring to their appointment. They will also receive a confirmation email with the details of their appointment, possibly including an option to cancel.
