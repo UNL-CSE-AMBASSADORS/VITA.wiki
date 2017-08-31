@@ -5,6 +5,7 @@
   * [[Getting Started|Getting-Started]]
   * [[Environment Setup|Environment-Setup]]
   * [[Style Guide|Style-Guide]]
+  * [[Git Process|Git-Process]]
 * [[Specifications|Specifications]]
   * [[Pages|Pages]]
   * [[User Stories|User-Stories]]
