@@ -1,4 +1,4 @@
-In short, this site is being developed with standard HTML, CSS, and javascript (jQuery and some AngularJS) on the frontend, PHP on the backend, and a MySQL database.
+In short, this site is being developed with standard HTML, CSS, javascript (jQuery and some AngularJS), and Bootstrap on the frontend, PHP on the backend, and a MySQL database.
 
 * [[Getting Started|Getting-Started]]
 * [[Environment Setup|Environment-Setup]]
