@@ -4,7 +4,7 @@
 
 [[Authentication|Authentication]] includes the test users for testing authentication.
 
-_The following information may be out of date:_
+_Older user stories:_
 
 There are 3 types of users for our site: clients, volunteers, and site coordinators.
 
