@@ -40,7 +40,7 @@
 * Hit the **plus sign (+)** to add a connection
 * Configure the proper settings
   * Connection name can be anything, for example VitaDev
-  * Set port to 8889 (use the default, 3306 if using XAMPP)
+  * Set port to 3306
   * Set username to `root`
   * Set the default schema to `vita`
 * Hit **Test Connection**
