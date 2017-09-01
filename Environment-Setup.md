@@ -17,7 +17,7 @@
 * Under **Web Server**, make sure the Web Server is set to **Apache** and set the Document Root to the _path to the repository's root directory_. This should be the same location that you cloned the repository into in the previous step.
 * Press **OK**
 * **Start** the _MAMP_ Server
-* **Test** that it was set up correctly by going to http://localhost:8888/ in your browser. If it worked correctly, you should see the index page of the VITA Website.
+* **Test** that it was set up correctly by going to http://localhost/ in your browser. If it worked correctly, you should see the index page of the VITA Website.
 
 ### Using _XAMPP_
 * Open _XAMPP_
