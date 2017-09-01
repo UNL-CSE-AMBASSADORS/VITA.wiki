@@ -12,7 +12,7 @@
 ### Using _MAMP_
 * Open _MAMP_
 * Go to **Preferences...**
-* Under **Ports**, set Apache Port to 8888 and the MySQL Port 8889 (the defaults are 80 and 3306, respectively)
+* Under **Ports**, set Apache Port to 80 and the MySQL Port 3306
 * Under **PHP**, the version should be at minimum 7. Consult a current team member for the current working version.
 * Under **Web Server**, make sure the Web Server is set to **Apache** and set the Document Root to the _path to the repository's root directory_. This should be the same location that you cloned the repository into in the previous step.
 * Press **OK**
