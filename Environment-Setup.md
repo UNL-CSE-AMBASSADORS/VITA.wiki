@@ -6,6 +6,9 @@
   * `git clone CLONE_URL`
   * `CLONE_URL` should be the URL you get from GitHub
   * for this repo, as of June 2017, the URL was `https://github.com/UNL-CSE-AMBASSADORS/VITA.git`
+  * We utilize a git submodule for PHPExcel, so run the following commands to initialize this submodule:
+    * `git submodule init`
+    * `git submodule update` 
 
 
 ## Setting up your server
