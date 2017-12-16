@@ -7,6 +7,7 @@
   * [[Environment Setup|Environment-Setup]]
   * [[Style Guide|Style-Guide]]
   * [[Git Process|Git-Process]]
+  * [[Database ERD|Database-ERD]]
 * [[Specifications|Specifications]]
   * [[Pages|Pages]]
   * [[User Stories|User-Stories]]
