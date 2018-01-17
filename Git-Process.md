@@ -1,7 +1,7 @@
 ## Our git process
 On the repo, all PRs go to the dev branch.
 1. Make sure your local (dev) branch is up to date by doing a `git pull`.
-2. Make a new branch with the issue number. `git checkout -b #-description`
+2. Make a new branch with the issue number. `git checkout -b <#-description>`
 3. Develop on that branch.
     * CLI Commits can be done with `git commit -m 'Descriptive message in present tense'`.
 4. Push your local branch up to the repo with `git push -u origin <branch-name>`.
