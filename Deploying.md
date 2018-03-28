@@ -9,3 +9,4 @@ You can manually transfer files:
 * Copy the new files from your file system to the new file system
 * Verify functionality is still working. If anything is wrong, revert to the files inside the OLD directory
 * Delete the OLD directory
+* Run the `finalizeDeploy.sh` script
