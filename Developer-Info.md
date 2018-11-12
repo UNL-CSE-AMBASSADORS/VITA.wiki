@@ -4,3 +4,4 @@ In short, this site is being developed with standard HTML5, CSS3, JavaScript (jQ
 * [[Environment Setup|Environment-Setup]]
 * [[Style Guide|Style-Guide]]
 * [[Git Process|Git-Process]]
+* [[Build Process|Build-Process]]
