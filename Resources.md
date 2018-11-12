@@ -14,4 +14,4 @@ Current Public Sites:
 * <http://lincolnvitacoalition.unl.edu/>
 * <http://www.unl.edu/smmc/unl-tax-assistance>
 
-Our contact about VITA itself is Dr. Moody, lmoody2@unl.edu
+Our contact about VITA itself is Virginia (Vicky) Calderon, vcalderon2@unl.edu, or Dr. Moody, lmoody2@unl.edu
