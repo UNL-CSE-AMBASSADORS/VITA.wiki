@@ -1,9 +1,7 @@
-### CSE Ambassadors Resources
+### Initialize UNL Resources
 
 Communication will primarily occur within Slack.  
-The CSE Ambassadors Slack URL is [cse-ambassadors.slack.com](https://cse-ambassadors.slack.com) and the channel is `#vita-project`.
-
-Colton Harper can help answer any questions or concerns about UNL's CSE Ambassadors.
+The Initialize UNL Slack URL is [initialize-unl.slack.com](https://initialize-unl.slack.com) and the channel is `#vita-project`.
 
 Matthew Meacham and Spencer Collins can help with questions regarding the development of this VITA project.
 
@@ -14,4 +12,4 @@ Current Public Sites:
 * <http://lincolnvitacoalition.unl.edu/>
 * <http://www.unl.edu/smmc/unl-tax-assistance>
 
-Our contact about VITA itself is Virginia (Vicky) Calderon, vcalderon2@unl.edu, or Dr. Moody, lmoody2@unl.edu
+Our contact about VITA itself is Katie McGuire, kmcguire@unl.edu, or Dr. Moody, lmoody2@unl.edu
