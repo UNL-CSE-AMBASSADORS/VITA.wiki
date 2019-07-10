@@ -18,4 +18,4 @@
   * _PHP_ usually comes with the server download.  It comes standard with _MAMP_ and _XAMPP_.
 * _node_/_npm_
   * [Download node](https://nodejs.org/en/download/)
-  * npm comes bundled with node, so the node download is all you need
+  * _npm_ comes bundled with _node_, so the _node_ download is all you need
