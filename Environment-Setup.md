@@ -13,6 +13,7 @@
 ## Setting up your server
 ### Using _MAMP_
 * Open _MAMP_
+  * If you get an error saying "Port 3306 is already in use", you have to task manager and terminate the process that is using that port--typically that process is `mysqld`
 * Go to **Preferences...**
 * Under **Ports**, set Apache Port to 80 and the MySQL Port 3306
 * Under **PHP**, the version should be at minimum 7. Consult a current team member for the current working version.
