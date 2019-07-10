@@ -16,3 +16,6 @@
   * [Download XAMPP](https://www.apachefriends.org/download.html)
 * _PHP_
   * _PHP_ usually comes with the server download.  It comes standard with _MAMP_ and _XAMPP_.
+* _node_/_npm_
+  * [Download node](https://nodejs.org/en/download/)
+  * npm comes bundled with node, so the node download is all you need
