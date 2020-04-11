@@ -12,4 +12,4 @@ You can manually transfer files:
 
 
 ### Footnote
-* The `vendor` directory contains the external code for connecting to the Azure BLOB Storage. However, the code only supported PHP5.6+, and so we manually changed some of the library code to work with PHP5.5 that the server ran. For this reason, it is important for the upload-documents functionality that the vendor code does not change.
+* The `vendor` directory contains the external code for connecting to the Azure BLOB Storage. However, the code only supported PHP5.6+, and so we manually changed some of the library code to work with PHP5.5 that the server ran. For this reason, it is important for the upload-documents functionality that the vendor code does not change. The only changes we actually made to the vendor code was to not use array constants, and instead changed them to array variables--so it is an easy few changes if updating this code is ever necessary.
