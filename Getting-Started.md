@@ -19,3 +19,6 @@
 * _node_/_npm_
   * [Download node](https://nodejs.org/en/download/)
   * _npm_ comes bundled with _node_, so the _node_ download is all you need
+* _composer_
+  * [Download Composer](https://getcomposer.org/download/)
+  * _Composer_ is a dependency manager for PHP
