@@ -6,7 +6,7 @@
   * `git clone CLONE_URL`
     * `CLONE_URL` should be the URL you get from GitHub
     * for this repo, as of June 2017, the URL was `https://github.com/UNL-CSE-AMBASSADORS/VITA.git`
-  * We utilize npm and a git submodule for PHPExcel, you can install these resources by running the script `./scripts/initRepo.sh`
+  * We utilize npm, composer, and a git submodule (for PHPExcel), you can install these resources by running the script `./scripts/initRepo.sh`
     * You have to run this command from the project's root directory
 
 
