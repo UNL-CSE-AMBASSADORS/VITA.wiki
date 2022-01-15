@@ -10,7 +10,7 @@ You can manually transfer files:
 * * Then go to vita, cp -R public_html OLD/public_html
 * Delete all the files (except the OLD directory **and the vendor directory** [See footnote])
 * Copy the new files from your file system to the new file system
-* * Select the files (17 directories, 5 files as of March 2021), right click and add to queue, then toggle transfer of queue. Overwrite if different size or source newer.
+* * Select the files (17 directories, 5 files as of March 2021, all in the middle left window, not the "Local Site" or "Remote Site" window), right click and add to queue, then toggle transfer of queue. Overwrite if different size or source newer.
 * Verify functionality is still working on server. If anything is wrong, revert to the files inside the OLD directory
 * Run the `finalizeDeploy.sh` script
 
