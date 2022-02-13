@@ -11,6 +11,7 @@ You can manually transfer files:
 * Delete all the files (except the OLD directory **and the vendor directory** [See footnote])
 * Copy the new files from your file system to the new file system
 * * Select the files (19 directories, 5 files as of February 2022, all in the middle left window, not the "Local Site" or "Remote Site" window), right click and add to queue, then toggle transfer of queue. Overwrite if different size or source newer (I think this ensures dist/ files are overwritten even if they may be the same size)
+* * config.php should be the only failed transfer
 * Verify functionality is still working on server. If anything is wrong, revert to the files inside the OLD directory
 * Run the `finalizeDeploy.sh` script (from `fac/vita`, run `./finalizeDeploy.sh`)
 
